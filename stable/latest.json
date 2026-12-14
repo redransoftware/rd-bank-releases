@@ -1,0 +1,9 @@
+{
+    "producto":  "RD-Bank",
+    "canal":  "stable",
+    "version":  "1.1.0",
+    "fecha":  "2026-12-14",
+    "url":  "https://github.com/redransoftware/rd-bank-releases/releases/download/v1.1.0/rd-bank-update-1.1.0.zip",
+    "sha256":  "ec08ddd0e799af36fe9f703129ea01d9c47d3b1bea83ce727b8a34c89e9373a1",
+    "notas":  "Primera version con actualizaciones automaticas y selector de mes corregido."
+}
