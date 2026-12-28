@@ -1,9 +1,9 @@
 {
     "producto":  "RD-Bank",
     "canal":  "stable",
-    "version":  "1.1.1",
+    "version":  "1.1.2",
     "fecha":  "2026-12-28",
-    "url":  "https://github.com/redransoftware/rd-bank-releases/releases/download/v1.1.1/rd-bank-update-1.1.1.zip",
-    "sha256":  "90b4748b647984c12b3ca3212c0f2ad037a9eb5bd8b1bac227ede531081f8b71",
-    "notas":  "Corrige la prevision de diciembre: al reclasificar o borrar un movimiento se restaura la prevision original del concepto. Luz vuelve a 100 EUR y Gas queda en 25,33 EUR."
+    "url":  "https://github.com/redransoftware/rd-bank-releases/releases/download/v1.1.2/rd-bank-update-1.1.2.zip",
+    "sha256":  "1e12e402ba26d299e87c309b2823205e87e5e1e2fc94335115601161138e81e6",
+    "notas":  "Corrige la importacion del extracto de ahorro: si la aportacion ya se creo desde la cuenta corriente, la linea se marca como Ya en hucha y se confirma sin duplicar la hucha ni el saldo. Restaura las aportaciones de noviembre que faltaban en Vacaciones (100 EUR) y Seguro Piso (27 EUR). En Movimientos de ahorro la descripcion se ve mas ancha, con tooltip y boton Ver."
 }
