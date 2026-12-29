@@ -1,9 +1,9 @@
 {
     "producto":  "RD-Bank",
     "canal":  "stable",
-    "version":  "1.1.2",
-    "fecha":  "2026-12-28",
-    "url":  "https://github.com/redransoftware/rd-bank-releases/releases/download/v1.1.2/rd-bank-update-1.1.2.zip",
-    "sha256":  "1e12e402ba26d299e87c309b2823205e87e5e1e2fc94335115601161138e81e6",
-    "notas":  "Corrige la importacion del extracto de ahorro: si la aportacion ya se creo desde la cuenta corriente, la linea se marca como Ya en hucha y se confirma sin duplicar la hucha ni el saldo. Restaura las aportaciones de noviembre que faltaban en Vacaciones (100 EUR) y Seguro Piso (27 EUR). En Movimientos de ahorro la descripcion se ve mas ancha, con tooltip y boton Ver."
+    "version":  "1.1.3",
+    "fecha":  "2026-12-29",
+    "url":  "https://github.com/redransoftware/rd-bank-releases/releases/download/v1.1.3/rd-bank-update-1.1.3.zip",
+    "sha256":  "416c969b1d948a3c700b4a328348a514b56aa14fd08f1707d029f3d3ab327070",
+    "notas":  "Al pulsar en una hucha se abre el desglose con el saldo inicial, todos sus movimientos, el importe y el saldo acumulado despues de cada uno. Indica el ultimo movimiento incluido y avisa si la suma no coincide con el saldo."
 }
